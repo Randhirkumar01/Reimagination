@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>InteractUp — Where nervous talkers become national leaders</title>
+    <meta
+      name="description"
+      content="A reimagined InteractUp: a free, student-led national community for speaking up, leading and connecting. Tell us how confident you feel and get a four-week path."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%8E%99%EF%B8%8F%3C/text%3E%3C/svg%3E"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#path">Skip to content</a>
+    <header>
+      <i id="bar"></i>
+      <div class="wrap nav">
+        <a class="brand" href="#top"
+          ><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+            <path
+              fill="currentColor"
+              d="M16 3C8.800 3 3 8 3 14.200c0 3.400 1.700 6.400 4.400 8.400L6 29l6.200-3.300c1.200.3 2.500.5 3.800.5 7.200 0 13-5 13-11.200S23.200 3 16 3z"
+            />
+            <circle cx="10.500" cy="14.500" r="1.700" fill="#fff" />
+            <circle cx="16" cy="14.500" r="1.700" fill="#fff" />
+            <circle cx="21.500" cy="14.500" r="1.700" fill="#fff" /></svg
+          >InteractUp</a
+        >
+        <nav class="links" aria-label="Sections">
+          <a href="#path">Your path</a><a href="#tracks">Tracks</a
+          ><a href="#network">Network</a><a href="#moments">Moments</a
+          ><a href="#join">Join</a>
+        </nav>
+        <button class="ic" id="theme" aria-label="Toggle light and dark theme">
+          ◐
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <canvas id="hc" aria-hidden="true"></canvas>
+        <div class="wrap">
+          <span class="pill">🎙️ Free · student-led · national community</span>
+          <h1>
+            Where <span id="w" class="gt">nervous talkers</span> become national
+            leaders.
+          </h1>
+          <p class="lead">
+            InteractUp helps students and young professionals speak up, lead and
+            connect, through real practice, peer circles and stages with zero
+            judgement. Move your cursor, or tap, and make some noise.
+          </p>
+          <div class="btns">
+            <a class="btn p" href="#path">Find my path</a
+            ><a class="btn" href="#network">Meet the community</a>
+          </div>
+          <div class="stats" aria-label="Community numbers">
+            <div class="stat">
+              <b><span data-n="5000">0</span>+</b><span>members</span>
+            </div>
+            <div class="stat">
+              <b><span data-n="45">0</span>+</b><span>colleges</span>
+            </div>
+            <div class="stat">
+              <b><span data-n="120">0</span>+</b><span>speaking showcases</span>
+            </div>
+            <div class="stat">
+              <b><span data-n="15000">0</span>+</b><span>peer connections</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="s" id="path">
+        <div class="wrap rv">
+          <p class="k">01 · Your path</p>
+          <h2>Start exactly where you are.</h2>
+          <p class="sub">
+            Nobody begins on stage. Tell us how confident you feel today and
+            what you want from the community, and we’ll shape your first four
+            weeks.
+          </p>
+          <div class="card pg">
+            <div>
+              <label class="lab" for="rng"
+                >How confident do you feel speaking up right now?</label
+              >
+              <input type="range" id="rng" min="1" max="10" value="4" />
+              <div class="scale"><span>Terrified</span><span>Ready</span></div>
+              <span class="lab">What do you want most?</span>
+              <div class="chips" role="group" aria-label="Goal">
+                <button class="chip" data-g="speak" aria-pressed="true">
+                  🎤 Speak up</button
+                ><button class="chip" data-g="lead" aria-pressed="false">
+                  🧭 Lead</button
+                ><button class="chip" data-g="net" aria-pressed="false">
+                  🤝 Connect</button
+                ><button class="chip" data-g="build" aria-pressed="false">
+                  🚀 Build
+                </button>
+              </div>
+            </div>
+            <div class="dialw">
+              <div id="dial"><strong id="lv">4</strong></div>
+              <div id="lvn" aria-live="polite"></div>
+            </div>
+          </div>
+          <ol id="plan" aria-live="polite"></ol>
+        </div>
+      </section>
+
+      <section class="s" id="tracks">
+        <div class="wrap rv">
+          <p class="k">02 · Tracks</p>
+          <h2>One community, six ways in.</h2>
+          <p class="sub">
+            Pick a track to see what it’s for and who it suits. Every one starts
+            with showing up, not performing.
+          </p>
+          <div class="tabs">
+            <div id="tl" role="tablist" aria-label="Tracks"></div>
+            <div class="card" id="tp" role="tabpanel" tabindex="0"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="s" id="network">
+        <div class="wrap rv">
+          <p class="k">03 · Network</p>
+          <h2>You’re never the only nervous one.</h2>
+          <p class="sub">
+            Every dot is a student who once hesitated before saying hello. Move
+            through the map to gather them, then drop yourself in.
+          </p>
+          <canvas
+            id="nc"
+            role="img"
+            aria-label="Animated network of community members"
+          ></canvas>
+          <div class="nrow">
+            <button class="btn p" id="add">Add me to the map</button
+            ><span
+              ><b id="np">45</b> members shown · <b id="nl">0</b> live
+              connections · click the map to move yourself</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="s" id="moments">
+        <div class="wrap rv">
+          <p class="k">04 · Moments</p>
+          <h2>See what showing up looks like.</h2>
+          <p class="sub">
+            Open mics, peer circles and campus chapters. Filter the gallery,
+            hover to tilt a tile, tap one to open it.
+          </p>
+          <div
+            class="chips"
+            id="gf"
+            role="group"
+            aria-label="Filter moments"
+          ></div>
+          <div id="gal"></div>
+        </div>
+      </section>
+      <div
+        id="lb"
+        hidden
+        role="dialog"
+        aria-modal="true"
+        aria-label="Gallery viewer"
+      >
+        <button class="lbtn" id="lx" aria-label="Close">✕</button
+        ><button class="lbtn" id="lp" aria-label="Previous">‹</button>
+        <div id="li"></div>
+        <button class="lbtn" id="ln" aria-label="Next">›</button>
+      </div>
+      <section class="s" id="join">
+        <div class="wrap rv">
+          <p class="k">05 · Join</p>
+          <h2>Say hello. We’ll take it from there.</h2>
+          <p class="sub">
+            Choose who you are and we’ll write your first message. Copy it, then
+            send it through InteractUp’s official channels.
+          </p>
+          <div class="jg">
+            <div class="card">
+              <span class="lab" style="margin-top: 0">I’m a…</span>
+              <div
+                class="chips"
+                id="roles"
+                role="group"
+                aria-label="Role"
+              ></div>
+              <h3
+                id="jh"
+                style="
+                  font-size: 26px;
+                  letter-spacing: -0.02em;
+                  margin: 22px 0 0;
+                "
+              ></h3>
+            </div>
+            <div class="card">
+              <b>Your message</b>
+              <div id="msg"></div>
+              <div class="btns">
+                <button class="btn p" id="cp">Copy message</button
+                ><a
+                  class="btn"
+                  href="https://www.interactup.in"
+                  target="_blank"
+                  rel="noopener"
+                  >Open interactup.in ↗</a
+                >
+              </div>
+              <p
+                id="cs"
+                role="status"
+                style="margin: 10px 0 0; color: var(--mut); font-size: 14px"
+              ></p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="fg">
+          <div>
+            <a class="brand" href="#top">InteractUp</a>
+            <p style="max-width: 34ch">
+              Accelerating potential through free, student-led communities for
+              speaking, leadership and real connection.
+            </p>
+            <a
+              class="btn"
+              href="https://www.interactup.in"
+              target="_blank"
+              rel="noopener"
+              >Visit interactup.in ↗</a
+            >
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <ul>
+              <li><a href="#path">Your path</a></li>
+              <li><a href="#tracks">Tracks</a></li>
+              <li><a href="#network">Network</a></li>
+              <li><a href="#moments">Moments</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Get involved</h4>
+            <ul>
+              <li><a href="#join" data-r2="Student">As a student</a></li>
+              <li>
+                <a href="#join" data-r2="Professional">As a professional</a>
+              </li>
+              <li><a href="#join" data-r2="College">For colleges</a></li>
+              <li><a href="#join" data-r2="Brand">For brands</a></li>
+            </ul>
+          </div>
+          <div class="card pc">
+            <h4>Today’s 30-second prompt</h4>
+            <div id="pq" aria-live="polite"></div>
+            <div id="pb"></div>
+            <div class="btns" style="margin-top: 14px">
+              <button class="btn p" id="pt">Start 30 seconds</button
+              ><button class="btn" id="pn">New prompt</button>
+            </div>
+            <p
+              id="pr"
+              role="status"
+              style="margin: 10px 0 0; font-size: 14px"
+            ></p>
+          </div>
+        </div>
+        <div class="fine fb">
+          <p style="margin: 0; max-width: 70ch">
+            A concept redesign made for the InteractUp Nexus National Hackathon.
+            Community figures come from InteractUp’s public materials and should
+            be checked against the official site before launch. Built as one
+            fast, dependency-free page with light and dark themes, keyboard
+            support and reduced-motion respect.
+          </p>
+          <span>© 2026 · Concept redesign</span>
+        </div>
+      </div>
+    </footer>
+    <button id="up" aria-label="Back to top"><span>↑</span></button>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
